@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="356" height="194" viewBox="0 0 356 194" role="img" aria-labelledby="title desc">
   <title id="title">Languages</title>
-  <desc id="desc">By bytes across 120 public non-fork repositories: C 28.5%, C++ 26.3%, HTML 13.3%, Python 12.8%, JavaScript 4.7%, Other 14.4%</desc>
+  <desc id="desc">By bytes across 120 public non-fork repositories: C 28.5%, C++ 26.2%, HTML 13.3%, Python 12.8%, JavaScript 4.7%, Other 14.4%</desc>
   <defs>
     <linearGradient id="sky" x2=".9" y2="1">
       <stop stop-color="#212642"/><stop offset="1" stop-color="#171a2c"/>
@@ -13,22 +13,22 @@
     <text x="335" y="32" text-anchor="end" fill="#a1adcd" font-size="11">BY CODE SIZE</text>
     <text x="82" y="112" text-anchor="middle" font-weight="bold" font-size="23" fill="#e6ebff">120</text>
     <text x="82" y="130" text-anchor="middle" font-size="12">repos</text>
-    <circle cx="82" cy="111" r="51" fill="none" stroke="#7aa2f7" stroke-width="14" stroke-dasharray="88.701 400" transform="rotate(-90.000 82 111)"/>
+    <circle cx="82" cy="111" r="51" fill="none" stroke="#7aa2f7" stroke-width="14" stroke-dasharray="88.683 400" transform="rotate(-90.000 82 111)"/>
     <circle cx="167" cy="57" r="4" fill="#7aa2f7"/>
     <text x="180" y="61">C</text><text x="335" y="61" text-anchor="end">28.5%</text>
-    <circle cx="82" cy="111" r="51" fill="none" stroke="#7ed7d7" stroke-width="14" stroke-dasharray="81.633 400" transform="rotate(12.460 82 111)"/>
+    <circle cx="82" cy="111" r="51" fill="none" stroke="#7ed7d7" stroke-width="14" stroke-dasharray="81.616 400" transform="rotate(12.439 82 111)"/>
     <circle cx="167" cy="79" r="4" fill="#7ed7d7"/>
-    <text x="180" y="83">C++</text><text x="335" y="83" text-anchor="end">26.3%</text>
-    <circle cx="82" cy="111" r="51" fill="none" stroke="#b59af8" stroke-width="14" stroke-dasharray="40.255 400" transform="rotate(106.978 82 111)"/>
+    <text x="180" y="83">C++</text><text x="335" y="83" text-anchor="end">26.2%</text>
+    <circle cx="82" cy="111" r="51" fill="none" stroke="#b59af8" stroke-width="14" stroke-dasharray="40.246 400" transform="rotate(106.939 82 111)"/>
     <circle cx="167" cy="101" r="4" fill="#b59af8"/>
     <text x="180" y="105">HTML</text><text x="335" y="105" text-anchor="end">13.3%</text>
-    <circle cx="82" cy="111" r="51" fill="none" stroke="#e7be82" stroke-width="14" stroke-dasharray="38.489 400" transform="rotate(155.011 82 111)"/>
+    <circle cx="82" cy="111" r="51" fill="none" stroke="#e7be82" stroke-width="14" stroke-dasharray="38.545 400" transform="rotate(154.962 82 111)"/>
     <circle cx="167" cy="123" r="4" fill="#e7be82"/>
     <text x="180" y="127">Python</text><text x="335" y="127" text-anchor="end">12.8%</text>
-    <circle cx="82" cy="111" r="51" fill="none" stroke="#ee91b1" stroke-width="14" stroke-dasharray="12.711 400" transform="rotate(201.060 82 111)"/>
+    <circle cx="82" cy="111" r="51" fill="none" stroke="#ee91b1" stroke-width="14" stroke-dasharray="12.707 400" transform="rotate(201.074 82 111)"/>
     <circle cx="167" cy="145" r="4" fill="#ee91b1"/>
     <text x="180" y="149">JavaScript</text><text x="335" y="149" text-anchor="end">4.7%</text>
-    <circle cx="82" cy="111" r="51" fill="none" stroke="#5c709e" stroke-width="14" stroke-dasharray="43.654 400" transform="rotate(218.148 82 111)"/>
+    <circle cx="82" cy="111" r="51" fill="none" stroke="#5c709e" stroke-width="14" stroke-dasharray="43.645 400" transform="rotate(218.158 82 111)"/>
     <circle cx="167" cy="167" r="4" fill="#5c709e"/>
     <text x="180" y="171">Other</text><text x="335" y="171" text-anchor="end">14.4%</text>
   </g>
