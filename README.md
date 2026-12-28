@@ -10,7 +10,7 @@ I make elegantly robust wheels for fun. 🌈
 - 😄 Pronouns: he, she, you, me, I, we, us, this, them, that.
 - 🎵 By the way, I love music, so I'm a big fan of HarumakiGohan!
 
-[**Résumé (PDF)**](./Yubin-Peng.pdf) · [Bilibili](https://space.bilibili.com/263032155/) · [Twitter](https://x.com/archibate) · [Steam](https://steamcommunity.com/id/archibate)
+[**Personal Website**](https://142857.red/) · [**Résumé (PDF)**](./Yubin-Peng.pdf) · [Bilibili](https://space.bilibili.com/263032155/) · [Twitter](https://x.com/archibate) · [Steam](https://steamcommunity.com/id/archibate)
 
 ![GitHub followers and stars for my repositories, parallel programming course and C++ guidebook](./assets/github.svg) ![Top languages by code size in my public, non-fork repositories](./assets/languages.svg)
 
