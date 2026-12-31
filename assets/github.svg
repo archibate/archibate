@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="356" height="194" viewBox="0 0 356 194" role="img" aria-labelledby="title desc">
   <title id="title">GitHub</title>
-  <desc id="desc">Followers: 2788; Personal repo stars: 1841; Parallel course stars: 4238; C++ guidebook stars: 1080</desc>
+  <desc id="desc">Followers: 2789; Personal repo stars: 1840; Parallel course stars: 4239; C++ guidebook stars: 1080</desc>
   <defs>
     <linearGradient id="sky" x2=".9" y2="1">
       <stop stop-color="#212642"/><stop offset="1" stop-color="#171a2c"/>
@@ -21,9 +21,9 @@
     <path fill="#687aa7" d="M284 126L315 92 331 111 319 104 314 111 310 106Z"/>
     <path fill="#2a3458" d="M156 194L211 170 247 158 279 128 307 143 356 114V194Z"/>
     <path fill="#14192f" d="M150 194Q220 168 277 171L327 143 356 137V194Z"/>
-    <text x="21" y="66">Followers</text><text x="221" y="66" text-anchor="end" font-size="15" font-weight="bold" fill="#e6ebff">2,788</text>
-    <text x="21" y="97">Personal repo stars</text><text x="221" y="97" text-anchor="end" font-size="15" font-weight="bold" fill="#e6ebff">1,841</text>
-    <text x="21" y="128">Parallel course stars</text><text x="221" y="128" text-anchor="end" font-size="15" font-weight="bold" fill="#e6ebff">4,238</text>
+    <text x="21" y="66">Followers</text><text x="221" y="66" text-anchor="end" font-size="15" font-weight="bold" fill="#e6ebff">2,789</text>
+    <text x="21" y="97">Personal repo stars</text><text x="221" y="97" text-anchor="end" font-size="15" font-weight="bold" fill="#e6ebff">1,840</text>
+    <text x="21" y="128">Parallel course stars</text><text x="221" y="128" text-anchor="end" font-size="15" font-weight="bold" fill="#e6ebff">4,239</text>
     <text x="21" y="159">C++ guidebook stars</text><text x="221" y="159" text-anchor="end" font-size="15" font-weight="bold" fill="#e6ebff">1,080</text>
   </g>
   <rect x=".5" y=".5" width="355" height="193" rx="15.5" fill="none" stroke="#384263"/>
